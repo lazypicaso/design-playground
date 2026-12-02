@@ -167,6 +167,8 @@ On the PR page on GitHub:
 3. Click **Start a review** (not "Add single comment")
 4. Click **Review changes** (top right), pick **Comment**, click **Submit review**
 
+Only Jacob's approval unlocks the **Merge** button. Your reviews help the team, but they don't merge anything.
+
 **Pitch a ticket.** Spotted something the app needs?
 
 ```text
