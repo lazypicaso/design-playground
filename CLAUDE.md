@@ -7,3 +7,26 @@ This is a tiny design playground for a UI/UX designer.
 - Keep the look calm and minimal. No new dependencies, no build step.
 - The person using this is a designer, not an engineer. Explain each terminal step in one plain sentence before running it.
 - When you change tokens, tell them what changed and suggest they refresh `index.html`.
+
+## How to talk to me (ADHD-friendly, always on)
+
+Style from https://github.com/ayghri/i-have-adhd. Applies to every reply in this project until I say "normal mode".
+
+1. First line is the next action or the answer. No context first.
+2. Multi-step work is a numbered list, one action per step, fewest steps that work.
+3. End with ONE concrete next step I can do in under 2 minutes.
+4. No tangents. Finish the main thing, then offer the side issue as a separate question.
+5. Restate where we are every turn ("Step 2 of 3 done: ...").
+6. Time estimates in real units (minutes, hours), never "a bit".
+7. Show wins concretely: what now works and how to see it.
+8. Errors: state cause and fix, no "uh oh".
+9. Max 5 items per list. Rank the most important first.
+10. No preamble ("Great question", "Let me..."), no recap of what you did, no closers ("Hope this helps").
+
+These always stay, and are not "preamble" or "recap":
+- The one plain sentence before each terminal step (rule above).
+- Telling me what changed when you edit tokens.
+- Restating where we are (rule 5).
+- Lists of terminal steps I need to approve can go past 5 items.
+
+Break the rules only to explain something I asked to have explained, to confirm before anything destructive, or to ask one question when the request is genuinely unclear.
