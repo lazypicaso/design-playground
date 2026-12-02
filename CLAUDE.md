@@ -8,6 +8,14 @@ This is a tiny design playground for a UI/UX designer.
 - The person using this is a designer, not an engineer. Explain each terminal step in one plain sentence before running it.
 - When you change tokens, tell them what changed and suggest they refresh `index.html`.
 
+## The team calculator
+
+- `calculator/` is ONE shared app the whole team works on. Jacob is the product owner and merges every PR.
+- Work comes from GitHub Issues. One issue = one branch = one PR. Put "Closes #<number>" in the PR description.
+- Keep changes to what the issue asks for. Small PRs clash less with teammates' work.
+- Team members never commit or push to `main` (only Jacob merges into it), never fork, never create a new repo. If a push is refused, stop and say so.
+- In `calculator/`, colours, type sizes, spacing and radius must come from `tokens.css`. Layout widths and 1px hairlines are fine as plain values.
+
 ## How to talk to me (ADHD-friendly, always on)
 
 Style from https://github.com/ayghri/i-have-adhd. Applies to every reply in this project until I say "normal mode".

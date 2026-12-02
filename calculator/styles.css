@@ -1,0 +1,58 @@
+/* Calculator v0: plain on purpose. Colours, type, spacing and radius come from ../tokens.css. */
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-bg);
+  color: var(--color-ink);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+}
+
+.calc {
+  width: 100%;
+  max-width: 320px;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-3);
+}
+
+/* Display */
+.display {
+  display: block;
+  text-align: right;
+  font-size: var(--text-2xl);
+  padding: var(--space-3) var(--space-2);
+  border-bottom: 1px solid var(--color-line);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* Keypad */
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2);
+}
+
+.key {
+  font: inherit;
+  font-size: var(--text-lg);
+  padding: var(--space-3) 0;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.key-clear  { grid-column: span 3; }
+.key-zero   { grid-column: span 2; }
+.key-op     { color: var(--color-accent); }
+.key-equals { background: var(--color-ink); color: var(--color-surface); border-color: var(--color-ink); }
