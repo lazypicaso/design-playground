@@ -34,10 +34,10 @@ Everything else is yours: layout, button shapes, motion, sound, personality. Mak
 ## Before you start
 
 1. Have a free GitHub account (github.com).
-2. Send Jacob your GitHub username. He'll add you to the repo.
+2. **Message Jacob your GitHub handle** (your username, e.g. `maya-design`). He'll invite you to the repo.
 3. Accept the invite GitHub emails you (or open github.com/mostmojo/design-playground/invitations).
 
-You can't clone or push until step 3 is done.
+The repo is public, so anyone can clone it. But you can't **push** your branch here (and so can't open your pull request) until step 3 is done.
 
 ## Level 1: Ship your first pull request
 
@@ -171,9 +171,8 @@ My pull request has a merge conflict. Walk me through resolving it, one step at 
 
 ## Stuck?
 
-- **"Repository not found" when cloning?** Either you're not logged in, or you haven't accepted the invite yet. Ask Claude `Run gh auth status and tell me if I'm logged in.` If you are, check your email for the invite or ask Jacob.
-- **Push refused (403)?** Same cause: accept the invite first. Don't let Claude fork or make a new repo.
-- **No GitHub account?** Sign up free at github.com, then send Jacob your username.
+- **Push refused (403 or "permission denied")?** You haven't accepted the invite yet. Check your email, or message Jacob your GitHub handle if you haven't. Don't let Claude fork or make a new repo.
+- **No GitHub account?** Sign up free at github.com, then message Jacob your GitHub handle.
 - **Company laptop blocks installs?** Pair with someone, or ask IT for Git + GitHub CLI.
 - **Login asks for a code?** Copy the code from the terminal into the browser window it opens.
 - **Something looks broken?** Ask Claude: `What's the state of my repo? Explain it simply.`
