@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Playground</title>
+  <link rel="stylesheet" href="tokens.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-bg);
+      color: var(--color-ink);
+      padding: var(--space-6) var(--space-4);
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 960px; margin: 0 auto; display: grid; gap: var(--space-6); }
+    .eyebrow { font-size: var(--text-xs); letter-spacing: .12em; text-transform: uppercase; color: var(--color-muted); margin-bottom: var(--space-3); }
+    h1 { font-size: var(--text-3xl); font-weight: 600; letter-spacing: -0.02em; line-height: 1.05; }
+    .lede { font-size: var(--text-lg); color: var(--color-muted); margin-top: var(--space-3); max-width: 40ch; line-height: 1.4; }
+
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--space-3); }
+    .swatch { background: var(--color-surface); border-radius: var(--radius-md); box-shadow: var(--shadow); overflow: hidden; }
+    .swatch .chip { height: 96px; border-bottom: 1px solid var(--color-line); }
+    .swatch p { font-size: var(--text-sm); padding: var(--space-2) var(--space-3); }
+    .swatch code { font-size: var(--text-xs); color: var(--color-muted); display: block; padding: 0 var(--space-3) var(--space-3); }
+
+    .scale { display: grid; gap: var(--space-3); }
+    .scale div { display: flex; align-items: baseline; gap: var(--space-4); border-bottom: 1px solid var(--color-line); padding-bottom: var(--space-3); }
+    .scale span { font-size: var(--text-xs); color: var(--color-muted); width: 80px; flex-shrink: 0; }
+
+    .card { background: var(--color-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow); padding: var(--space-5); max-width: 420px; }
+    .card h3 { font-size: var(--text-xl); font-weight: 600; margin-bottom: var(--space-2); }
+    .card p { font-size: var(--text-md); color: var(--color-muted); line-height: 1.5; margin-bottom: var(--space-4); }
+    .btn { display: inline-block; background: var(--color-accent); color: #fff; font-size: var(--text-md); font-weight: 500; padding: var(--space-2) var(--space-4); border-radius: 999px; text-decoration: none; }
+    footer { font-size: var(--text-sm); color: var(--color-muted); }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Design Playground · v1</p>
+    <h1>Your tokens,<br>live on a page.</h1>
+    <p class="lede">Every colour, size and radius here comes from <code>tokens.css</code>. Change a token, refresh, done.</p>
+  </header>
+
+  <section>
+    <p class="eyebrow">Colour</p>
+    <div class="swatches" id="swatches"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Type scale</p>
+    <div class="scale" id="scale"></div>
+  </section>
+
+  <section>
+    <p class="eyebrow">Component</p>
+    <div class="card">
+      <h3>Agentic-first design</h3>
+      <p>Describe the change. Let Claude edit the tokens. Review the diff. Ship it.</p>
+      <a class="btn" href="#">Primary action</a>
+    </div>
+  </section>
+
+  <footer>Built in a workshop. Versioned with Git. Lives on GitHub.</footer>
+</main>
+
+<script>
+  const css = getComputedStyle(document.documentElement);
+  const colours = ["bg","surface","ink","muted","line","accent","accent-2","accent-3"];
+  document.getElementById("swatches").innerHTML = colours.map(c => {
+    const v = css.getPropertyValue(`--color-${c}`).trim();
+    return `<div class="swatch"><div class="chip" style="background:var(--color-${c})"></div><p>${c}</p><code>${v}</code></div>`;
+  }).join("");
+
+  const sizes = ["3xl","2xl","xl","lg","md","sm","xs"];
+  document.getElementById("scale").innerHTML = sizes.map(s => {
+    const v = css.getPropertyValue(`--text-${s}`).trim();
+    return `<div><span>${s} · ${v}</span><p style="font-size:var(--text-${s})">The quick brown fox</p></div>`;
+  }).join("");
+</script>
+</body>
+</html>
